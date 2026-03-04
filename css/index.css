@@ -1,0 +1,329 @@
+/*------------------||HEADER||----------------*/
+.cabecera{
+    color: white;
+    background: rgb(39, 36, 36);
+    font-size: 16px;
+    display: flex;
+   
+}
+.logo  {
+    height: 50px;
+    width: auto;
+    display: flex;
+
+}
+.logo p, span{
+    display: flex;
+    align-items: center;
+}
+.logo span{
+    color: chocolate;
+    font-size: 1.5rem;
+}
+.logo p{
+    font-weight: 900;
+    font-size: 1.5rem;
+    margin-right: 3px;
+}
+
+.busqueda {
+    display: flex;
+    
+    align-items: center;
+    justify-content: center;
+    
+    flex:1;
+    
+}
+.busqueda a{
+    font-weight: 600;
+    color: azure;
+    text-decoration: none;
+    padding:1.1rem 2rem;
+    transition: all 0.5s;
+    
+}
+.busqueda a:hover{
+    color:chocolate;
+    background-color: rgb(255, 255, 255);
+}
+.login-register{
+    display: flex;
+    align-items: center;
+}
+.login-register a{
+    text-decoration: none;
+    color: chocolate;
+    display: inline-flex;
+    margin: 0.4rem;
+    padding: 0.6rem;
+    font-weight: 600;
+    border-radius: 7px;
+    border: 0.1rem chocolate ;
+    border-style: solid;
+}
+
+.login-register #register{
+   background-color: white;
+    
+}
+
+.login-register #login:hover{
+    background-color: chocolate;
+    color: white;
+    transition: all 0.5s;
+    
+}
+.login-register #register:hover{
+    background-color: chocolate;
+    color: white;
+    transition: all 0.5s;
+    
+}
+.linea{
+    display: block;
+    border: 1px solid gray;
+    margin-top: 1rem;
+    margin-right: 4rem;
+    margin-left: 4rem;
+}
+/*------------------|MAIN||----------------*/
+.carrusel {
+  margin: 20px auto;
+  width: 90%;
+  overflow: hidden;
+  
+}
+
+.grupo {
+  display: flex;
+  width: 600%; 
+  animation: mover 25s infinite linear;
+}
+
+.zapato {
+ 
+  height: 40rem;
+  background-color: rgb(39, 36, 36);
+  display: inline-flex;
+  width: 16.666%;
+  
+}
+.zapato img {
+    height: 100%;
+    width: auto;
+    
+}
+.zapato .textozapato{
+    display: blocks-flex;
+    margin-top: 10%;
+    text-align: center;
+    margin-left: 3%;
+    margin-right: 3%;
+    
+}
+.zapato .textozapato h1{
+    color: chocolate;
+    font-size: 40px;
+    font-weight: 700;
+}
+.zapato .textozapato h4{
+    color: gray;
+    font-size: 20px;
+    font-weight: 700;
+}
+.zapato .textozapato p{
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+}
+@keyframes mover {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); } 
+}
+.carrito a {
+  display: inline-flex;
+  align-self: flex-end;   
+  margin-top: 1rem;
+  padding: 1rem 2rem;
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+  margin-right: 12px;
+  font-weight: 600;
+}
+.carrito a:hover{
+    color: chocolate;
+    box-shadow: 0px 4px 10px rgb(41, 37, 37);
+    transform: scale(1.05);
+}
+.seccion-sneaker {
+  display: flex;
+  align-items: center;
+  margin-left: 3rem;
+  margin-right: 3rem;
+  margin-bottom: 3rem;
+}
+
+.texto {
+  flex: 0 0 40%;
+  display: flex;
+  flex-direction: column;
+}
+
+.texto a {
+  display: inline-flex;
+  align-self: flex-end;   
+  margin-top: 1rem;
+  padding: 1rem 2rem;
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+  margin-right: 12px;
+}
+.texto a:hover{
+    color: chocolate;
+    box-shadow: 0px 4px 10px rgb(41, 37, 37);
+    transform: scale(1.05);
+}
+.imagenes {
+  overflow: hidden;
+  flex: 1;
+  display: flex;
+  gap: 0.5rem;
+  margin:15px;
+  justify-content: end;
+  
+  
+}
+.imagenes img:hover{
+    transform:scale(1.2);
+}
+
+.imagenes img {
+  flex: 1;
+  
+    width: auto;
+  height: 300px;    
+  object-fit: cover;
+  transition:  1.5s ease;
+}
+.texto h2{
+    color: chocolate;
+    
+    font-weight: 700;
+    
+}
+.texto h4{
+    margin: 0px;
+}
+/*------------------||FOOTER||----------------*/
+.site-footer{
+    background-color: rgb(39, 36, 36);
+    display: flex;
+    justify-content: center;    
+    height: 30%;
+    color: white;
+    
+    
+}
+
+.footer-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;;
+  align-items: center;
+}
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 7rem;
+  width: 85%;
+  
+  
+  
+}
+.footer-columns a{
+    text-decoration: none;
+    
+}
+.footer-columns ul{
+    margin: 0;
+    padding: 0;
+}
+.footer-columns li{
+    list-style-type: none;
+    margin: 10px;
+    font-weight: lighter;
+}
+.footer-columns h3{
+    font-weight: bold;
+    border-bottom: 5px solid chocolate;
+}
+.footer-columns > div {
+  flex: 1;
+}
+.footer-columns .footer-siguenos img{
+    height: 20px;
+    width: auto;
+}
+.redes{
+    display: inline-flex;
+    justify-content: center;
+    gap: 1rem;
+    
+}
+.redes .footer-facebook {
+    display: flex;
+    height: 30px;
+    width: 30px;
+    border-radius: 100%;
+    background-color:gray;
+    transition: all 0.2s;
+    align-items: center;
+    justify-content: center;
+}
+.redes .footer-facebook:hover {
+    background-color: rgb(96, 96, 218);
+}
+.redes .footer-instagram {
+    display: flex;
+    height: 30px;
+    width: 30px;
+    border-radius: 100%;
+    background-color:gray;
+    transition: all 0.2s;
+    align-items: center;
+    justify-content: center;
+}
+.redes .footer-instagram:hover {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+.redes .footer-twitter {
+    display: flex;
+    height: 30px;
+    width: 30px;
+    border-radius: 100%;
+    background-color:gray;
+    transition: all 0.2s;
+    align-items: center;
+    justify-content: center;
+}
+.redes .footer-twitter:hover {
+    background-color: rgb(26, 26, 29);
+}
+.redes .footer-linkedin {
+    display: flex;
+    height: 30px;
+    width: 30px;
+    border-radius: 100%;
+    background-color:gray;
+    transition: all 0.2s;
+    align-items: center;
+    justify-content: center;
+}
+.redes .footer-linkedin:hover {
+    background-color: rgb(71, 71, 235);
+}
